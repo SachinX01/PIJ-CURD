@@ -73,11 +73,6 @@ The system uses 4 main tables:
 - **Employee** - Company employees who request support
 - **StandardProcedure** - Standard troubleshooting procedures
 
-## Documentation
-
-- [QUICK_START.md](QUICK_START.md) - 5-minute setup guide
-- [CHANGES_SUMMARY.md](CHANGES_SUMMARY.md) - Overview of modernization updates
-- [UPDATE_SUMMARY.md](UPDATE_SUMMARY.md) - Detailed technical changes
 
 ## Features by Role
 
@@ -112,10 +107,3 @@ This is an educational project. For production use, implement:
 - Proper authentication/authorization layer
 - Input sanitization enhancements
 
-## License
-
-Educational project for coursework submission.
-
-## Author
-
-Created as part of Java database programming coursework.
